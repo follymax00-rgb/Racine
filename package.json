@@ -1,0 +1,16 @@
+{
+  "name": "racines",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site de l'association Racines — prêts sans intérêts",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
